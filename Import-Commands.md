@@ -1,4 +1,4 @@
-[ProGuard][proguard] [source code][source] was imported into git format by using [fast-export][fast-export].
+[ProGuard][proguard] [source code][source] was imported into git by using [fast-export][fast-export].
 
 [proguard]: https://www.guardsquare.com/en/proguard
 [source]: https://sourceforge.net/p/proguard/code/ci/default/tree/
